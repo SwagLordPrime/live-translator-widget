@@ -1,0 +1,18 @@
+{
+ "name": "Live Translator",
+ "prompt": "A widget that starts live translation: pick a language, tap Translate, and a new Claude chat opens to translate between me and someone who speaks it.",
+ "look": {
+  "level": 3,
+  "style": "Their hello",
+  "idea": "One tap starts talking in their language",
+  "hero": "Their speech bubble with hello in their language",
+  "archetype": "headline",
+  "palette": "deep blue, yellow bubble, white button",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": []
+}
